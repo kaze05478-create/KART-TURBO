@@ -56,7 +56,7 @@ try {
   const { RoomEnvironment } = await import('three/addons/environments/RoomEnvironment.js');
   Object.assign(window, { THREE, GLTFLoader, RoomEnvironment });
   for (const n of ['audio', 'models', 'world', 'game', 'lobby']) {
-    const sc = document.createElement('script'); sc.src = 'js/' + n + '.js'; sc.async = false;
+    const sc = document.createElement('script'); sc.src = n + '.js'; sc.async = false;
     document.body.appendChild(sc);
   }
 } catch (e) {
