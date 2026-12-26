@@ -1,0 +1,50 @@
+
+  html,body{margin:0;height:100%;overflow:hidden;background:#8fd3f7;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;user-select:none;-webkit-user-select:none;touch-action:none}
+  #game{position:fixed;inset:0;width:100%;height:100%;display:block}
+
+  .hud{position:fixed;top:12px;pointer-events:none;text-shadow:0 2px 4px #000;font-weight:700}
+  #hudL{left:12px}
+  #hudR{right:12px;text-align:right}
+  .box{background:rgba(0,0,0,.5);padding:8px 12px;border-radius:12px;min-width:120px;margin-bottom:8px;line-height:1.45}
+  .box b{font-size:20px}
+  #barWrap{height:9px;background:rgba(255,255,255,.2);border-radius:5px;overflow:hidden;margin-top:6px;width:150px}
+  #barFill{height:100%;width:0%;background:#ffd166}
+
+  .topBtns{position:fixed;top:12px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:5}
+  .tbtn{background:rgba(0,0,0,.5);border:2px solid rgba(255,255,255,.3);color:#fff;border-radius:10px;padding:8px 12px;font-weight:700;font-size:14px;cursor:pointer}
+
+  #msg{position:fixed;top:32%;left:50%;transform:translate(-50%,-50%);font-size:36px;font-weight:900;text-shadow:0 4px 12px #000;opacity:0;pointer-events:none;white-space:nowrap}
+  #cd{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;font-size:110px;font-weight:900;text-shadow:0 6px 18px #000;opacity:0}
+  #cd.show{opacity:1}
+
+  #overlay{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.7);padding:20px;z-index:10}
+  #overlay.show{display:flex}
+  .card{background:#1c2430;border:2px solid #ffd166;border-radius:16px;padding:24px;max-width:360px;width:100%;text-align:center}
+  .card h1{font-size:30px;color:#ffd166;margin-bottom:8px}
+  .card p{font-size:15px;line-height:1.5;color:#dfe6ee;margin-bottom:14px}
+  .card .small{font-size:13px;color:#9fb0c3;margin-top:12px}
+  .btn{background:#ffd166;color:#1c2430;border:none;border-radius:12px;padding:14px 24px;font-size:17px;font-weight:800;width:100%;cursor:pointer;min-height:48px;margin-bottom:10px}
+  .btn.alt{background:#2a3644;color:#fff}
+
+  .pad{position:fixed;display:none;align-items:center;justify-content:center;border-radius:50%;background:rgba(255,255,255,.16);border:2px solid rgba(255,255,255,.38);color:#fff;font-size:13px;font-weight:800;touch-action:none;user-select:none;-webkit-user-select:none;z-index:6}
+  .pad.on{background:rgba(255,255,255,.4)}
+  #bL{left:14px;bottom:14px;width:84px;height:84px}
+  #bR{left:110px;bottom:14px;width:84px;height:84px}
+  #bGas{right:14px;bottom:14px;width:100px;height:100px;background:rgba(230,57,70,.35);border-color:rgba(230,57,70,.8)}
+  #bBrake{right:124px;bottom:14px;width:84px;height:84px}
+  #bDrift{right:110px;bottom:110px;width:74px;height:74px;background:rgba(79,195,255,.3);border-color:rgba(79,195,255,.8)}
+  #bItem{right:14px;bottom:124px;width:74px;height:74px;background:rgba(255,209,102,.3);border-color:rgba(255,209,102,.8)}
+  @media (hover:none) and (pointer:coarse){ .pad{display:flex} }
+
+  #lobby{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:12px;box-sizing:border-box;overflow:auto;background:linear-gradient(#0006,#0000 35%,#000a)}
+  #lobby h1{margin:0;font-size:34px;color:#ffd166;text-shadow:0 4px 0 #0008;letter-spacing:2px}
+  #panel{background:#1c2430ee;border-radius:16px;padding:12px;width:100%;max-width:560px}
+  .row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;margin:6px 0}
+  .opt{background:#2a3644;color:#fff;border:2px solid transparent;border-radius:10px;padding:9px 12px;font-weight:700;cursor:pointer}
+  .opt.sel{border-color:#ffd166;background:#46566b}
+  .lbl{width:70px;font-size:12px;color:#9fb0c3;font-weight:700}
+  #play{width:100%;font-size:22px}
+  #info{font-size:13px;line-height:1.5;text-align:center;color:#dfe6ee}
+  #mini{position:fixed;left:12px;top:12px;width:140px;height:140px;border:2px solid #ffd166;z-index:4;background:#0007;border-radius:12px;pointer-events:none}
+  body.menu .hud,body.menu .topBtns,body.menu #mini,body.menu .pad{display:none!important}
+  #hudL{top:164px}
